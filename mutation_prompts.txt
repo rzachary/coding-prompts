@@ -1,0 +1,33 @@
+Here are some effective prompts you could use with AWS Q for Dev to analyze PIT mutation testing results and improve your test suite:
+
+1. "Analyze these PIT mutation results and identify patterns in surviving mutants across our codebase."
+
+2. "Given this PIT report showing surviving mutants in our authentication service, generate specific test cases that would kill these mutants."
+
+3. "Here's a method with several surviving PIT mutants and its current test suite. What test assertions or scenarios are we missing?"
+
+4. "For these conditional operator mutations that survived, suggest test cases that cover the boundary conditions."
+
+5. "Review these equivalent mutants flagged by PIT and explain why they're semantically equivalent to the original code."
+
+6. "From this PIT report, which classes have the lowest mutation coverage? Suggest a testing strategy to address them."
+
+7. "For this specific surviving mutant where a null check was removed, generate a test that would fail if the null check is missing."
+
+8. "Analyze these PIT-detected surviving mutants related to exception handling and suggest tests that would validate proper exception behavior."
+
+9. "Transform these surviving mathematical operator mutations into concrete test cases with specific input values that would detect the changes."
+
+10. "Looking at these PIT results, suggest refactorings to our code that would make it more testable and less prone to surviving mutations."
+
+11. "Given these complex logical condition mutations that survived, draft test scenarios that would verify each branch of the condition."
+
+12. "Based on this PIT report showing surviving mutants in our data processing pipeline, recommend integration tests that would catch these issues."
+
+13. "For these statement deletion mutants that survived, what does this reveal about potentially redundant code, and how should we address it?"
+
+14. "Show me test improvements for this service class where method call mutations survived PIT testing."
+
+15. "Generate a test strategy document based on these PIT results, prioritizing areas where mutations are consistently surviving."
+
+These prompts focus on turning the analytical insights from PIT into concrete actions by leveraging AWS Q's ability to understand both code and testing principles.

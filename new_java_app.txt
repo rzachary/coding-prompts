@@ -1,0 +1,36 @@
+Create a new Java application from scratch with the following specifications:
+
+[APPLICATION NAME]: big_gigante
+[PURPOSE]: REST API end point that provides 
+
+Technical Requirements:
+- Java version: Java 21
+- Build system: Gradle
+- Application type: Web
+- Framework(s): Spring Boot
+- Database: Postgres
+- External APIs: None
+- Design patterns: None
+
+Features:
+1. [Feature 1 - describe in detail]
+2. [Feature 2 - describe in detail]
+3. [Feature 3 - describe in detail]
+
+Project structure:
+- Include appropriate package naming conventions
+- Use best practices for Java architecture (e.g., MVC, layered architecture)
+- Include proper exception handling
+- Add unit tests for core functionality
+- Include configuration files as needed
+
+Additional requirements:
+- [Security considerations]
+- [Performance expectations]
+- [Scalability needs]
+- [Any other specific requirements]
+
+Deliverables:
+- Complete source code
+- Build instructions
+- Brief documentation explaining the architecture and how to use the application
